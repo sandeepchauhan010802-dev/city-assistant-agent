@@ -1,0 +1,17 @@
+# Web Search (Tavily)
+tavily-python
+
+# LLM SDKs
+google-genai
+mistralai
+
+# LangChain orchestration & integrations
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-mistralai
+langchain-tavily
+
+# Environment variables
+python-dotenv

@@ -1,0 +1,30 @@
+# Virtual environments (uv / venv)
+.venv/
+venv/
+env/
+
+# Environment variables & API keys (never push these!)
+.env
+.env.*
+!.env.example
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Vector stores / local DBs / temp data (uncomment if you don't want to push them)
+# chroma_db/
+# faiss_index/
+# *.db
+# *.sqlite3
+
+# macOS & Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
